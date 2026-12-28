@@ -1,0 +1,24 @@
+# Git metadata
+.git
+.gitignore
+**/.git
+**/.gitignore
+
+# Maven build output (except the WAR required by Docker)
+target/*
+!target/jpetstore.war
+**/target/*
+!**/target/jpetstore.war
+
+# IDE files
+.idea
+.vscode
+*.iml
+
+# Logs
+*.log
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
